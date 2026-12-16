@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Guloggratis Ad API](#guloggratis-ad-api) | `/v2/guloggratis/ad` | 1 | One Guloggratis classified. query is the full ad URL from a search result. |
-| [Guloggratis Search API](#guloggratis-search-api) | `/v2/guloggratis/search` | 1 | Guloggratis classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. Guloggratis, the Danish classifieds board. A keyword opens `/s/q-{keyword}/`. |
+| [Guloggratis Ad API](#guloggratis-ad-api) | `/v2/guloggratis/ad` | 100 | One Guloggratis classified. query is the full ad URL from a search result. |
+| [Guloggratis Search API](#guloggratis-search-api) | `/v2/guloggratis/search` | 100 | Guloggratis classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. Guloggratis, the Danish classifieds board. A keyword opens `/s/q-{keyword}/`. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One Guloggratis classified. query is the full ad URL from a search result.
 
-`GET | POST https://api.piloterr.com/v2/guloggratis/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/guloggratis/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -156,7 +156,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Guloggratis classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. Guloggratis, the Danish classifieds board. A keyword opens `/s/q-{keyword}/`.
 
-`GET | POST https://api.piloterr.com/v2/guloggratis/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/guloggratis/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -323,7 +323,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/guloggratis/ad` **1**, `/v2/guloggratis/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/guloggratis/ad` **100**, `/v2/guloggratis/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Guloggratis API return?
 
